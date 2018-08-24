@@ -1,7 +1,7 @@
-### # Welcome to the Very-Track wiki!
-### # This Wiki pretends to describe the whole application Very-Track.
+### Welcome to the Very-Track wiki!
+### This Wiki pretends to describe the whole application Very-Track.
 
-### ## Very-Track is a project from an application that will be able to track a delivery going to somewhere. It's main function is track a delivery to a simple store-customer (or any kind of custumer). Following this premise, this application will become the store more closer to customer, and it pretenteds do delivery this proximity providing a real time tracking to the customer and store.
+### Very-Track is a project from an application that will be able to track a delivery going to somewhere. It's main function is track a delivery to a simple store-customer (or any kind of custumer). Following this premise, this application will become the store more closer to customer, and it pretenteds do delivery this proximity providing a real time tracking to the customer and store.
 
 ### Functional requirements:
 * 1 - Me, like a custumer, want track my delivery in real time.
