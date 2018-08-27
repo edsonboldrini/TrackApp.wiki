@@ -21,7 +21,7 @@
 |1|Admin|system to be multiplatform (web-application and mobile app)||
 |2|Customer|know the information of the deliver with one click||
 |3|Customer|know when the deliver has departed with notification||
-|4|Customer|know when the deliver has departed with notification||
+|4|Customer|know the data from the deliver(name, function...)||
 
 ### Business rules:
 |N|Description|priority|
