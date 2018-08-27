@@ -26,6 +26,8 @@
 ||Description|so that...|
 |---|---|---|
 |1|The customer must always accept the delivery before the deliveryman departs.||
-
+|2|||
+|3|||
+|4|||
 
 
