@@ -15,10 +15,12 @@
 |7|delivery driver|inform that the deliver has done||
 
 ### Non-Functional Requirements:
-* 1 - Me, like a Admin, would like the system to be multiplatform (web-application and mobile app).
-* 2 - Me, like a customer, want to know the information of the deliver with one click.
-* 3 - Me, like a customer, want to know when the deliver has departed with notification.
-* 4 -
+||As a/an|I want to...|so that...|
+|---|---|---|---|
+|1|Admin|the system to be multiplatform (web-application and mobile app)|
+|2|customer|know the information of the deliver with one click|
+|3|customer|know when the deliver has departed with notification|
+|4|
 
 ### Business rules:
 * 1 - The customer must always accept the delivery before the deliveryman departs.
