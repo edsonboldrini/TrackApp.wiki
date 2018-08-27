@@ -4,7 +4,7 @@
 ### Very-Track is a project from an application that will be able to track a delivery going to somewhere. It's main function is track a delivery to a simple store-customer (or any kind of custumer). Following this premise, this application will become the store more closer to customer, and it pretenteds do delivery this proximity providing a real time tracking to the customer and store.
 
 ### Functional requirements:
-||As a/an|I want to...|so that...|
+|N|As a/an|I want to...|so that...|
 |---|---|---|---|
 |1|customer|track my delivery in real time||
 |2|delivery driver|know if has someone in the place to catch the product||
@@ -15,7 +15,7 @@
 |7|delivery driver|inform that the deliver has done||
 
 ### Non-Functional Requirements:
-||As a/an|I want to...|so that...|
+|N|As a/an|I want to...|so that...|
 |---|---|---|---|
 |1|Admin|the system to be multiplatform (web-application and mobile app)|
 |2|customer|know the information of the deliver with one click|
@@ -23,7 +23,7 @@
 |4|
 
 ### Business rules:
-||Description|so that...|
+|N|Description|so that...|
 |---|---|---|
 |1|The customer must always accept the delivery before the deliveryman departs.||
 |2|||
