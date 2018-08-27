@@ -6,20 +6,20 @@
 ### Functional requirements:
 |N|As a/an|I want to...|so that...|
 |---|---|---|---|
-|1|customer|track my delivery in real time||
-|2|delivery driver|know if has someone in the place to catch the product||
-|3|customer|see all of my product that will be delivered||
-|4|delivery driver|know the information of the deliver||
-|5|customer|cancel the deliver||
-|6|delivery driver|communicate with the customer||
-|7|delivery driver|inform that the deliver has done||
+|1|Customer|track my delivery in real time||
+|2|Customer|cancel the deliver||
+|3|Customer|see all of my product that will be delivered||
+|4|Deliveryman|know if has someone in the place to catch the product||
+|5|Deliveryman|know the information of the deliver||
+|6|Deliveryman|communicate with the customer||
+|7|Deliveryman|inform that the deliver has done||
 
 ### Non-Functional Requirements:
 |N|As a/an|I want to...|so that...|
 |---|---|---|---|
 |1|Admin|the system to be multiplatform (web-application and mobile app)|
-|2|customer|know the information of the deliver with one click|
-|3|customer|know when the deliver has departed with notification|
+|2|Customer|know the information of the deliver with one click|
+|3|Customer|know when the deliver has departed with notification|
 |4|
 
 ### Business rules:
