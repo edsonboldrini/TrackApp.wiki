@@ -17,7 +17,7 @@
 |---|---|---|
 |Greve da Instituição| 2 - Baixo | 4 - Alto |
 |Falta de equipamentos| 2 - Baixo | 5 - Muito Alto |
-|Necessidade de capacitação técnica| 3 - Médio | 3 - Médio |
+|Necessidade de capacitação técnica| 4 - Alto | 3 - Médio |
 |Falta de clientes para testes| 3 - Médio | 4 - Médio |
 |Saída de alguém da equipe| 2 - Baixo | 4 - Alto |
 |Falta de internet| 3 - Médio | 2 - Baixo |
