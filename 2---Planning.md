@@ -4,7 +4,7 @@
 # Recursos
 
 | Papel | Responsabilidades | Competências | Autoridade |
-|---|---|---|---|---|
+|---|---|---|---|
 |Gerente de Projeto| Gerenciar as etapas do desenvolvimento do projeto, determinar as atividades, acompanhar andamento.|| Edson, Felipe, Yago |
 |Analista de Sistema| Planejar as atividades e desenvolvê-las.|| Edson, Felipe, Yago |
 |Consultor| Acompanhar desenvolvimento do projeto e instruir os demais recursos nas atividades|| Fabiano Ruy |
