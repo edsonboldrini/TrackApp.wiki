@@ -3,14 +3,21 @@
 
 # Recursos
 
-| Ator | Papel | Responsabilidades | Competências | Autoridade |
+| Papel | Responsabilidades | Competências | Autoridade |
 |---|---|---|---|---|
-|Edson, Felipe, Yago|Gerente de Projeto| Gerenciar as etapas do desenvolvimento do projeto, determinar as atividades, acompanhar andamento.|| 5 |
-|Edson, Felipe, Yago|Analista de Sistema| Planejar as atividades e desenvolvê-las.|| 3 |
-|Fabiano Ruy|Consultor| Acompanhar desenvolvimento do projeto e instruir os demais recursos nas atividades|| 3 |
-||Potencial Cliente| Prover informações a respeito dos recursos do projeto e se vai atender as necessidades.| Dono de loja. | 1 |
-
+|Gerente de Projeto| Gerenciar as etapas do desenvolvimento do projeto, determinar as atividades, acompanhar andamento.|| Edson, Felipe, Yago |
+|Analista de Sistema| Planejar as atividades e desenvolvê-las.|| Edson, Felipe, Yago |
+|Consultor| Acompanhar desenvolvimento do projeto e instruir os demais recursos nas atividades|| Fabiano Ruy |
 
 # Cronograma
 
 # Riscos
+
+| Descrição | Probabilidade | Impacto |
+|---|---|---|
+|Greve da Instituição| 2 - Baixo | 4 - Alto |
+|Falta de equipamentos| 2 - Baixo | 5 - Muito Alto |
+|Necessidade de capacitação técnica| 3 - Médio | 3 - Médio |
+|Falta de clientes para testes| 3 - Médio | 4 - Médio |
+|Saída de alguém da equipe| 2 - Baixo | 4 - Alto |
+|Falta de internet| 3 - Médio | 2 - Baixo |
