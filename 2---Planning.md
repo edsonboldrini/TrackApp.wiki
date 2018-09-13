@@ -10,6 +10,15 @@
 |Consultor| Acompanhar desenvolvimento do projeto e instruir os demais recursos nas atividades|| Fabiano Ruy |
 
 # Cronograma
+| Atividade | Tempo | Data Final |
+|---|---|---|
+||||
+||||
+||||
+||||
+||||
+||||
+
 
 # Riscos
 
