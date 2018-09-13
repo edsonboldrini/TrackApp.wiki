@@ -11,7 +11,7 @@
 
 # Cronograma
 | Atividade | Tempo | Data Inicial-Final |
-|---|---|------|
+|---|---|---|
 | Documentar escopo, objetivos, requisitos e regras de negócio do projeto | 2 semanas | 20/08/18-03/09/18 |
 | Planejar o projeto analisando os requisitos. Produzir EAP, Cronograma e Análise de riscos | 1 semana e 4 dias | 03/08/18-14/08/18 |
 |  |  |  |
