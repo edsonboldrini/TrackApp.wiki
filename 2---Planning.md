@@ -14,7 +14,7 @@
 |---|---|---|
 | Documentar escopo, objetivos, requisitos e regras de negócio do projeto | 2 semanas | 20/08/18-03/09/18 |
 | Planejar o sistema (macro): Produzir EAP, Cronograma e Análise de riscos | 1 semana e 4 dias | 03/09/18-14/09/18 |
-| Análise dos requisitos e classes do sistema | 1 semana e 4 dias | 17/09/18-28/09/18 |
+| Análise dos casos de uso e classes do sistema | 1 semana e 4 dias | 17/09/18-28/09/18 |
 | Projetar o sistema: Produzir arquitetura, protótipos de tela, lógicas de negócio e projeto do banco | 2 semanas | 01/10/18-15/10/18 |
 | Implementar o sistema | 1 mês e meio | 15/10/18-23/11/18 |
 | Testes | 2 semanas | 26/11/18-07/12/18 |
