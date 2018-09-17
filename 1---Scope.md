@@ -16,6 +16,9 @@
 |8|Deliveryman|Inform to store that the deliver has done||
 |9|Deliveryman|Inform that the delivery may change the time/date of the deliver||
 |10|Customer|Confirm that someone will be at home to receive the delivery||
+|11|Store|arrange with the deliveryman the delivery||
+|12|Store|send the link of the delivery to the customer||
+|13|Store|register the customer using email,phone and address||
 
 ### Non-Functional Requirements:
 |N|As a/an|I'd like to...|priority|
@@ -25,6 +28,7 @@
 |3|Customer|Know when the delivery has departed with a notification||
 |4|Customer|Know the data from the delivery(name, function...)||
 |5|Deliveryman|Know the delivery items as first information||
+|6|Customer|Know the track of the delivery without a account||
 
 ### Business rules:
 |N|Description|Priority|
