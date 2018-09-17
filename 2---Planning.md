@@ -31,3 +31,4 @@
 |Falta de clientes para testes| 3 - Médio | 4 - Médio |
 |Saída de alguém da equipe| 2 - Baixo | 4 - Alto |
 |Falta de internet| 3 - Médio | 2 - Baixo |
+|Subestimar o Escopo| 4 - Alto | 5 - Muito Alto|
