@@ -14,6 +14,8 @@
 |6|Deliveryman|Know if has someone in the place to catch the ordert||
 |7|Deliveryman|Chat with the customer||
 |8|Deliveryman|Inform to store that the deliver has done||
+|9|Deliveryman|Inform that the delivery may change the time/date of the deliver||
+|10|Customer|Confirm that someone will be at home to receive the delivery||
 
 ### Non-Functional Requirements:
 |N|As a/an|I'd like to...|priority|
@@ -29,7 +31,7 @@
 |---|---|---|
 |1|The customer must always accept the delivery before the deliveryman departs||
 |2|After the store sign up in the app, all the deliveries have to be registered and tracked by the app||
-|3|||
+|3|The users can't have more then one account||
 |4|||
 
 
