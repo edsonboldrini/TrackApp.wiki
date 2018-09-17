@@ -12,6 +12,7 @@
 
 ### Tecnológicos
 Hardware: 3 computadores, 2 telefones android.
+
 Software: Hospedagem na núvem. Visual Studio. 
 
 # Dados
