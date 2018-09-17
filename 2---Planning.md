@@ -32,6 +32,7 @@ Codificação do sistema
 ### Estratégia de armazenamento
 
 Todos os documentos colaborativos serão armazenados neste Github.
+
 Documentos em fase de desenvolvimento que precisão de outra ferramenta serão mantidos no Google Drive, assim que estiverem finalizados serão movidos para o Github.
 
 # Cronograma
