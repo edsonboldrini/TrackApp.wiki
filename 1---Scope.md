@@ -17,9 +17,9 @@
 |8|Deliveryman|Inform to store that the deliver has done||
 |9|Deliveryman|Inform that the delivery may change the time/date of the deliver||
 |10|Customer|Confirm that someone will be at home to receive the delivery||
-|11|Store|arrange with the deliveryman the delivery||
-|12|Store|send the link of the delivery to the customer||
-|13|Store|register the customer using email,phone and address||
+|11|Store|Arrange with the deliveryman the delivery||
+|12|Store|Send the link of the delivery to the customer||
+|13|Store|Register the customer using email,phone and address||
 
 ### Non-Functional Requirements:
 |N|As a/an|I'd like to...|priority|
