@@ -3,11 +3,35 @@
 
 # Recursos
 
+### Humanos
 | Papel | Responsabilidades | Competências | Autoridade |
 |---|---|---|---|
 |Gerente de Projeto| Gerenciar as etapas do desenvolvimento do projeto, determinar as atividades, acompanhar andamento.|| Edson, Felipe, Yago |
 |Analista de Sistema| Planejar as atividades e desenvolvê-las.|| Edson, Felipe, Yago |
 |Consultor| Acompanhar desenvolvimento do projeto e instruir os demais recursos nas atividades|| Fabiano Ruy |
+
+### Tecnológicos
+Hardware: 3 computadores, 2 telefones android.
+Software: Hospedagem na núvem. Visual Studio. 
+
+# Dados
+
+### Artefatos
+
+Documentação do projeto:
+- Requisitos.
+- Análise
+- Projeto
+- Codificação
+- Testes
+- Planejamento
+
+Codificação do sistema
+
+### Estratégia de armazenamento
+
+Todos os documentos colaborativos serão armazenados neste Github.
+Documentos em fase de desenvolvimento que precisão de outra ferramenta serão mantidos no Google Drive, assim que estiverem finalizados serão movidos para o Github.
 
 # Cronograma
 | Atividade | Tempo | Data Inicial-Final |
