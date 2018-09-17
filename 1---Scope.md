@@ -4,27 +4,28 @@
 ### TrackApp is a project from an application that will be able to track a delivery going to somewhere. It's main function is track a delivery to a simple store-customer (or any kind of custumer). Following this premise, this application will become the store more closer to customer, and it pretenteds do delivery this proximity providing a real time tracking to the customer and store.
 
 ### Functional requirements:
-|N|As a/an|I'd like to...|priority|
+|N|As a/an|I'd like to...|Priority|
 |---|---|---|---|
-|1|Customer|track my delivery in real time||
-|2|Customer|cancel the deliver if necessary||
-|3|Customer|see all of my product that will be delivered in a photo||
-|4|Deliveryman|know the information about deliver(place, route...)||
-|5|Deliveryman|know the information about the recipient||
-|6|Deliveryman|know if has someone in the place to catch the ordert||
-|7|Deliveryman|chat with the customer||
-|8|Deliveryman|inform to store that the deliver has done||
+|1|Customer|Track my delivery in real time||
+|2|Customer|Cancel the delivery if necessary||
+|3|Customer|See all of my product that will be delivered in a photo||
+|4|Deliveryman|Know the information about delivery(place, route...)||
+|5|Deliveryman|Know the information about the recipient||
+|6|Deliveryman|Know if has someone in the place to catch the ordert||
+|7|Deliveryman|Chat with the customer||
+|8|Deliveryman|Inform to store that the deliver has done||
 
 ### Non-Functional Requirements:
 |N|As a/an|I'd like to...|priority|
 |---|---|---|---|
-|1|Admin|system to be multiplatform (web-application and mobile app)||
-|2|Customer|know the information of the deliver with one click||
-|3|Customer|know when the deliver has departed with notification||
-|4|Customer|know the data from the deliver(name, function...)||
+|1|Admin|System to be multiplatform (web-application and mobile app)||
+|2|Customer|Know the information of the deliver with one click||
+|3|Customer|Know when the delivery has departed with a notification||
+|4|Customer|Know the data from the delivery(name, function...)||
+|5|Deliveryman|Know the delivery items as first information||
 
 ### Business rules:
-|N|Description|priority|
+|N|Description|Priority|
 |---|---|---|
 |1|The customer must always accept the delivery before the deliveryman departs||
 |2|After the store sign up in the app, all the deliveries have to be registered and tracked by the app||
