@@ -1,8 +1,8 @@
 ### Welcome to the TrackApp wiki!
-### This Wiki pretends to describe the whole application TrackApp.
+### This Wiki intend to describe the whole application TrackApp.
 
 ### Objective:
-### TrackApp is a project from an application that will be able to track a delivery going to somewhere. It's main function is track a delivery to a simple store-customer (or any kind of custumer). Following this premise, this application will become the store more closer to customer, and it pretenteds do delivery this proximity providing a real time tracking to the customer and store.
+### TrackApp is a project from an application that will be able to track a delivery going to somewhere. It's main function is track a delivery to a simple store-customer (or any kind of custumer). Following this premise, this application will turn the store more closer to customer, and it intend do delivery this proximity providing a real time tracking to the customer and store.
 
 ### Functional requirements:
 |N|As a/an|I'd like to...|Priority|
@@ -27,7 +27,7 @@
 |1|Admin|System to be multiplatform (web-application and mobile app)||
 |2|Customer|Know the information of the deliver with one click||
 |3|Customer|Know when the delivery has departed with a notification||
-|4|Customer|Know the data from the delivery(name, function...)||
+|4|Customer|follow the delivery in readl time||
 |5|Deliveryman|Know the delivery items as first information||
 |6|Customer|Know the track of the delivery without a account||
 
