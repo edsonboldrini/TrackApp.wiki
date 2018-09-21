@@ -27,7 +27,7 @@
 |1|Admin|System to be multiplatform (web-application and mobile app)||
 |2|Customer|Know the information of the deliver with one click||
 |3|Customer|Know when the delivery has departed with a notification||
-|4|Customer|follow the delivery in readl time||
+|4|Customer|follow the delivery in real time||
 |5|Deliveryman|Know the delivery items as first information||
 |6|Customer|Know the track of the delivery without a account||
 
