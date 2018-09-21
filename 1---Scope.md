@@ -20,6 +20,9 @@
 |11|Store|Arrange with the deliveryman the delivery||
 |12|Store|Send the link of the delivery to the customer||
 |13|Store|Register the customer using email,phone and address||
+|14|User|Register on the application||
+|15|Store|Register the delivery itens||
+
 
 ### Non-Functional Requirements:
 |N|As a/an|I'd like to...|priority|
@@ -37,6 +40,7 @@
 |1|The customer must always accept the delivery before the deliveryman departs||
 |2|After the store sign up in the app, all the deliveries have to be registered and tracked by the app||
 |3|The users can't have more then one account||
-|4|||
+|4|The delivery itens must be small, thus a car or a motocycle can deliver||
+|5|The deliveryman can delivery itens from more than one store||
 
 
